@@ -3,9 +3,9 @@ Dealership Review & Management System
 This repository contains the Capstone Project for the IBM Full Stack Software Developer Professional Certificate. It is a cloud-native, microservices-based application designed to manage car dealership listings and customer reviews with integrated sentiment analysis.
 
 Project Details
-Project Name: Dealership Review & Management System
+Project Name: fullstack_developer_capstone
 
-Repository Name: car-dealership-capstone
+Repository Name: xrwvm-fullstack_developer_capstone
 
 Course: IBM Full Stack Software Developer Capstone
 
